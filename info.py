@@ -68,17 +68,17 @@ TUTORIAL = environ.get("TUTORIAL", "https://t.me/+DQg8ISdFoVgzYTY9")
 TUTORIAL_2 = environ.get("TUTORIAL_2", "https://t.me/+DQg8ISdFoVgzYTY9")
 TUTORIAL_3 = environ.get("TUTORIAL_3", "https://t.me/+DQg8ISdFoVgzYTY9")
 
-SHORTENER_API = environ.get("SHORTENER_API", "af2492502a6364145ea8c019324d4c14ff5d9c52")
-SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "shortxlinks.com")
+SHORTENER_API = environ.get("SHORTENER_API", "e13ce7c3287a3f535a1db6a8fc1c3384a757139a")
+SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "arolinks.com")
 
-SHORTENER_API2 = environ.get("SHORTENER_API2", "e915e6a2bba1ba146f667539aec1074ee0760c14")
-SHORTENER_WEBSITE2 = environ.get("SHORTENER_WEBSITE2", "softurl.in")
+SHORTENER_API2 = environ.get("SHORTENER_API2", "e13ce7c3287a3f535a1db6a8fc1c3384a757139a")
+SHORTENER_WEBSITE2 = environ.get("SHORTENER_WEBSITE2", "arolinks.com")
 
-SHORTENER_API3 = environ.get("SHORTENER_API3", "0e72abea5f7a21317df1d939f60a823f72b796b0")
-SHORTENER_WEBSITE3 = environ.get("SHORTENER_WEBSITE3", "urllinkshort.in")
+SHORTENER_API3 = environ.get("SHORTENER_API3", "")
+SHORTENER_WEBSITE3 = environ.get("SHORTENER_WEBSITE3", "")
 
-TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "200"))
-THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "200"))
+TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "400"))
+THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "400"))
 
 MOVIE_UPDATE_NOTIFICATION = bool(environ.get("MOVIE_UPDATE_NOTIFICATION", True))
 NO_RESULTS_MSG = bool(environ.get("NO_RESULTS_MSG", True))
